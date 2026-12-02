@@ -5,7 +5,9 @@
 项目模型：W2_0_3jpt.3dm（场地 810 x 558 m，建筑群最高 90 m，中间有运动场；场地在澳门艺术博物馆 / 观音像海滨一带）。
 汇报日期：2026年12月11日
 
-> 学号：1250038701　姓名：_谭秉宽　
+> 学号：1250038701　姓名：谭秉宽
+
+> 仓库：https://github.com/TanBingkuan/student-render-skill　Skill 名：view-to-render
 
 ## Purpose
 
@@ -15,7 +17,7 @@
 
 ## Requirements
 
-- Codex 环境（或实际使用的环境）：本仓库的出图是在 Muse 的图像生成工具上实际跑通的；在 Codex 里使用时，请用你实际验证过的图像生成工具，填入名称：________
+- Codex 环境（或实际使用的环境）：本仓库的出图是在 Muse 的图像生成工具上实际跑通的；在 Codex 里使用时，请用实际验证过的图像生成工具（本仓库实际使用 Muse 的图像生成工具）
 - Rhino 版本：用于导出源视图，不直接渲染 .3dm；导出时用的是项目同一版模型 W2_0_3jpt.3dm
 - 不需要购买指定 API 或第三方软件来完成本课。
 
@@ -33,6 +35,7 @@
 - `examples/input/perspective-01.png` — Rhino 固定机位透视，东南往西北，相机抬高约 15-20 m
 - `examples/input/plan-01.png` — 模型平面，Top 正投影，图上方为北，建筑斜向于北向；`plan-line.png` 为彩色线稿核对参考
 - `examples/input/section-A-A.png` — 剖面 A-A，剖切线南北向在场地东侧（平面红线标 A-B），场地长轴 22.1 度；全页另存为 `section-A-A-sheet.png`
+- `examples/input/section-A-A-v2.png` — 新剖面线稿（用户 2026-11-24 16:14 发来）：中央高塔 20 层 + 裙楼带，左侧低楼 4 层，右侧平坦运动场地面板；此图原样用于 PPT 第 6 页（编号 06，输入页）的剖面源图，run-04 渲染保持原版不变（用户 16:19–16:20 决定）
 - `examples/input/site-context-macau-aerial.png` — 场地实景参考，带标注和 Airbus 水印，仅作核对，不作提交源图
 
 目标材料：日间浅色暖石材立面 + 暖木裙楼 / 庭院墙，玻璃、铺装、绿化、人物。
